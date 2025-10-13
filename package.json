@@ -2,7 +2,7 @@
   "name": "dependabot-group-test",
   "version": "1.0.0",
   "dependencies": {
-    "@angular/core": "11.0.0",
+    "@angular/core": "20.3.4",
     "@angular/common": "11.0.0",
     "@angular/platform-browser": "11.0.0",
     "express": "4.16.0",
